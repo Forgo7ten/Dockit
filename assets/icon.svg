@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" fill="none">
+  <defs>
+    <linearGradient id="orbitD" x1="55" y1="43" x2="202" y2="213" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#22D3EE"/>
+      <stop offset=".5" stop-color="#818CF8"/>
+      <stop offset="1" stop-color="#E879F9"/>
+    </linearGradient>
+    <linearGradient id="box" x1="0" y1="0" x2="40" y2="45" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F0ABFC"/>
+      <stop offset="1" stop-color="#7C3AED"/>
+    </linearGradient>
+    <filter id="blur">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="portal">
+      <path d="M84 65H117C155 65 181 90 181 128C181 166 155 191 117 191H84V65Z"/>
+    </clipPath>
+  </defs>
+
+  <rect width="256" height="256" rx="48" fill="#090D20"/>
+
+  <!-- Orbital rings -->
+  <ellipse cx="128" cy="128" rx="109" ry="56"
+           transform="rotate(-32 128 128)"
+           stroke="#22D3EE" stroke-width="2" opacity=".45"
+           stroke-dasharray="14 9"/>
+
+  <ellipse cx="128" cy="128" rx="96" ry="77"
+           transform="rotate(32 128 128)"
+           stroke="#A78BFA" stroke-width="1.5" opacity=".3"/>
+
+  <!-- D -->
+  <path d="M70 48H117C162 48 196 82 196 128C196 174 162 208 117 208H70V48Z"
+        stroke="url(#orbitD)" stroke-width="13" stroke-linejoin="round"
+        filter="url(#blur)"/>
+
+  <!-- Floating containers -->
+  <g clip-path="url(#portal)" stroke-linejoin="round">
+
+    <g transform="translate(94 85) rotate(-15 18 19)">
+      <path d="M0 10L17 1L35 10L18 20Z" fill="#F5D0FE"/>
+      <path d="M0 10V30L18 40V20Z" fill="#C026D3"/>
+      <path d="M35 10V30L18 40V20Z" fill="#86198F"/>
+    </g>
+
+    <g transform="translate(132 107) rotate(15 18 19)">
+      <path d="M0 10L17 1L35 10L18 20Z" fill="#BAE6FD"/>
+      <path d="M0 10V30L18 40V20Z" fill="#0284C7"/>
+      <path d="M35 10V30L18 40V20Z" fill="#075985"/>
+    </g>
+
+    <g transform="translate(91 143) rotate(7 18 19)">
+      <path d="M0 10L17 1L35 10L18 20Z" fill="#A7F3D0"/>
+      <path d="M0 10V30L18 40V20Z" fill="#059669"/>
+      <path d="M35 10V30L18 40V20Z" fill="#065F46"/>
+    </g>
+
+    <g transform="translate(142 151) scale(.7) rotate(-10 18 19)">
+      <path d="M0 10L17 1L35 10L18 20Z" fill="#FDE68A"/>
+      <path d="M0 10V30L18 40V20Z" fill="#D97706"/>
+      <path d="M35 10V30L18 40V20Z" fill="#92400E"/>
+    </g>
+  </g>
+
+  <!-- Orbit nodes -->
+  <circle cx="32" cy="99" r="5" fill="#22D3EE"/>
+  <circle cx="207" cy="68" r="4" fill="#C084FC"/>
+  <circle cx="215" cy="163" r="5" fill="#818CF8"/>
+
+  <!-- Stars -->
+  <path d="M47 44L51 56L63 60L51 64L47 76L43 64L31 60L43 56Z" fill="#67E8F9"/>
+  <path d="M205 104L208 112L216 115L208 118L205 126L202 118L194 115L202 112Z" fill="#E879F9"/>
+  <path d="M176 211L179 220L188 223L179 226L176 235L173 226L164 223L173 220Z" fill="#67E8F9"/>
+  <circle cx="68" cy="205" r="2.5" fill="#A78BFA"/>
+</svg>
