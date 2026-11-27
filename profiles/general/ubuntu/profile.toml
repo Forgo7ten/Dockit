@@ -1,0 +1,8 @@
+schema_version = 1
+id = "general/ubuntu"
+description = "Interactive Ubuntu environment"
+version = "0.1.0"
+compose_file = "compose.yaml"
+service = "dev"
+shell = ["/bin/bash", "-l"]
+workdir = "/data/workspace"
