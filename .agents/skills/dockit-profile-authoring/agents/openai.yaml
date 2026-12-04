@@ -1,0 +1,4 @@
+interface:
+  display_name: "Dockit Profile Authoring"
+  short_description: "Generate, review, and repair Docker Profiles"
+  default_prompt: "Read the canonical Dockit main Profile specification, then generate, review, or repair the requested Profiles. Apply edits only when requested and report actual validation results."

@@ -1,0 +1,20 @@
+services:
+  dev:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        - DOCKIT_UID=${DOCKIT_UID:-1000}
+        - DOCKIT_GID=${DOCKIT_GID:-1000}
+        - DOCKIT_USER
+    init: true
+    stdin_open: true
+    tty: true
+    command: ["sleep", "infinity"]
+    working_dir: /data/workspace
+    volumes:
+      - type: bind
+        source: ${DOCKIT_PROJECT_DIR:?project directory required}
+        target: /data/workspace
+        bind:
+          create_host_path: false
